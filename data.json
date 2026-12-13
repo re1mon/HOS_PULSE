@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-13T18:31:06.456472+00:00",
+  "generated_at": "2026-12-13T18:44:10.238848+00:00",
   "owner": "re1mon",
   "repositories": [
+    {
+      "name": "HOS_ARTWORK_EXTRACTOR",
+      "full_name": "re1mon/HOS_ARTWORK_EXTRACTOR",
+      "html_url": "https://github.com/re1mon/HOS_ARTWORK_EXTRACTOR",
+      "description": "Portable Windows tool for extracting artwork pages from PDF files with configurable detection modes and presets.",
+      "pushed_at": "2026-12-07T15:01:54Z",
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "release": {
+        "tag_name": "v1.0.1",
+        "name": "HOS_ARTWORK_EXTRACTOR v1.0.1",
+        "published_at": "2026-12-07T15:01:54Z",
+        "html_url": "https://github.com/re1mon/HOS_ARTWORK_EXTRACTOR/releases/tag/v1.0.1"
+      }
+    },
+    {
+      "name": "HOS_ATLAS",
+      "full_name": "re1mon/HOS_ATLAS",
+      "html_url": "https://github.com/re1mon/HOS_ATLAS",
+      "description": "HOS ATLAS \u2014 Visual Reference Intelligence for Eagle",
+      "pushed_at": "2026-12-13T16:29:46Z",
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "release": {
+        "tag_name": "v1.0.0",
+        "name": "HOS ATLAS v1.0.0",
+        "published_at": "2026-12-13T13:50:22Z",
+        "html_url": "https://github.com/re1mon/HOS_ATLAS/releases/tag/v1.0.0"
+      }
+    },
     {
       "name": "HOS_HARVEST_STANDALONE",
       "full_name": "re1mon/HOS_HARVEST_STANDALONE",
@@ -37,23 +71,6 @@
       }
     },
     {
-      "name": "HOS_ARTWORK_EXTRACTOR",
-      "full_name": "re1mon/HOS_ARTWORK_EXTRACTOR",
-      "html_url": "https://github.com/re1mon/HOS_ARTWORK_EXTRACTOR",
-      "description": "Portable Windows tool for extracting artwork pages from PDF files with configurable detection modes and presets.",
-      "pushed_at": "2026-12-07T15:01:54Z",
-      "archived": false,
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "open_issues_count": 0,
-      "release": {
-        "tag_name": "v1.0.1",
-        "name": "HOS_ARTWORK_EXTRACTOR v1.0.1",
-        "published_at": "2026-12-07T15:01:54Z",
-        "html_url": "https://github.com/re1mon/HOS_ARTWORK_EXTRACTOR/releases/tag/v1.0.1"
-      }
-    },
-    {
       "name": "HOS_Material_Library_Manager",
       "full_name": "re1mon/HOS_Material_Library_Manager",
       "html_url": "https://github.com/re1mon/HOS_Material_Library_Manager",
@@ -71,6 +88,18 @@
       }
     },
     {
+      "name": "HOS_PULSE",
+      "full_name": "re1mon/HOS_PULSE",
+      "html_url": "https://github.com/re1mon/HOS_PULSE",
+      "description": "Live GitHub development widgets for Notion and static websites.",
+      "pushed_at": "2026-12-13T18:43:57Z",
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "release": null
+    },
+    {
       "name": "HOS_Perfect_Dark",
       "full_name": "re1mon/HOS_Perfect_Dark",
       "html_url": "https://github.com/re1mon/HOS_Perfect_Dark",
@@ -85,23 +114,6 @@
         "name": "HOS Perfect Dark v2.2.0",
         "published_at": "2026-12-10T11:55:29Z",
         "html_url": "https://github.com/re1mon/HOS_Perfect_Dark/releases/tag/v2.2.0"
-      }
-    },
-    {
-      "name": "HOS_ATLAS",
-      "full_name": "re1mon/HOS_ATLAS",
-      "html_url": "https://github.com/re1mon/HOS_ATLAS",
-      "description": "HOS ATLAS \u2014 Visual Reference Intelligence for Eagle",
-      "pushed_at": "2026-12-13T16:29:46Z",
-      "archived": false,
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "open_issues_count": 0,
-      "release": {
-        "tag_name": "v1.0.0",
-        "name": "HOS ATLAS v1.0.0",
-        "published_at": "2026-12-13T13:50:22Z",
-        "html_url": "https://github.com/re1mon/HOS_ATLAS/releases/tag/v1.0.0"
       }
     }
   ]
