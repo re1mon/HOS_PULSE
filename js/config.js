@@ -1,4 +1,11 @@
-const DEFAULT_REPOS = ['HOS_HARVEST_STANDALONE', 'HOS_HOUDINI_PRIVACY_CLEANER', 'HOS_ARTWORK_EXTRACTOR'];
+const DEFAULT_REPOS = [
+  'HOS_HARVEST_STANDALONE',
+  'HOS_HOUDINI_PRIVACY_CLEANER',
+  'HOS_ARTWORK_EXTRACTOR',
+  'HOS_Material_Library_Manager',
+  'HOS_Perfect_Dark',
+  'HOS_ATLAS'
+];
 const cleanText = (value, fallback, max = 120) => { const text = String(value ?? '').trim().replace(/[<>]/g, ''); return text.slice(0, max) || fallback; };
 export function parseConfig(search = window.location.search) {
   const params = new URLSearchParams(search);

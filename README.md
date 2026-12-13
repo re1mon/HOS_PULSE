@@ -15,6 +15,8 @@ HOS PULSE is a dependency-free HTML/CSS/JavaScript application. It reads public 
 
 No GitHub token, server, build step, Python installation, Houdini installation, or paid service is required for public repositories.
 
+With no `repos` parameter, the dashboard requests the six initial HOS repositories and renders one card per repository. Each card shows inferred activity state, last commit time, latest release, and direct GitHub links.
+
 ## Supported parameters
 
 | Parameter | Values | Default |

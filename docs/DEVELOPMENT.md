@@ -11,6 +11,8 @@
 - Added GitHub repository, commit, latest-release, and repository-discovery request boundaries.
 - Added a 15-minute cache with stale fallback support and in-memory fallback for iframe/private-storage restrictions.
 - Added compact, expanded card, and dashboard renderers.
+- Configured the default dashboard to show one card for each of the six initial HOS repositories.
+- Added explicit last-commit and inferred activity text to every repository card.
 - Added a widget generator with URL preview and clipboard copy.
 - Added explicit connection states and graceful missing-release/partial-failure handling.
 
