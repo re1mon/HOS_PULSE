@@ -15,6 +15,7 @@
 - Configured the default dashboard to show one card for each of the six initial HOS repositories.
 - Added explicit last-commit and inferred activity text to every repository card.
 - Added compact-list activity colors: green active, blue recently updated, amber inactive, and red archived.
+- Added a GitHub Actions snapshot workflow for Notion uploads, refreshing `data.json` every 15 minutes without exposing credentials.
 - Added a widget generator with URL preview and clipboard copy.
 - Added explicit connection states and graceful missing-release/partial-failure handling.
 
