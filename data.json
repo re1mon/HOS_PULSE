@@ -1,1 +1,108 @@
-{"generated_at":null,"owner":"re1mon","repositories":[]}
+{
+  "generated_at": "2026-12-13T17:26:04.477934+00:00",
+  "owner": "re1mon",
+  "repositories": [
+    {
+      "name": "HOS_HARVEST_STANDALONE",
+      "full_name": "re1mon/HOS_HARVEST_STANDALONE",
+      "html_url": "https://github.com/re1mon/HOS_HARVEST_STANDALONE",
+      "description": "Standalone portable HOS HARVEST video frame harvesting tool",
+      "pushed_at": "2026-12-09T13:57:22Z",
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "release": {
+        "tag_name": "v1.0.4",
+        "name": "HOS HARVEST v1.0.4",
+        "published_at": "2026-12-09T13:51:38Z",
+        "html_url": "https://github.com/re1mon/HOS_HARVEST_STANDALONE/releases/tag/v1.0.4"
+      }
+    },
+    {
+      "name": "HOS_HOUDINI_PRIVACY_CLEANER",
+      "full_name": "re1mon/HOS_HOUDINI_PRIVACY_CLEANER",
+      "html_url": "https://github.com/re1mon/HOS_HOUDINI_PRIVACY_CLEANER",
+      "description": "A portable Windows utility for removing personal and machine metadata from Houdini files before sharing.",
+      "pushed_at": "2026-12-07T14:51:15Z",
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "release": {
+        "tag_name": "v1.0.1",
+        "name": "HOS Houdini Privacy Cleaner v1.0.1",
+        "published_at": "2026-12-07T14:47:52Z",
+        "html_url": "https://github.com/re1mon/HOS_HOUDINI_PRIVACY_CLEANER/releases/tag/v1.0.1"
+      }
+    },
+    {
+      "name": "HOS_ARTWORK_EXTRACTOR",
+      "full_name": "re1mon/HOS_ARTWORK_EXTRACTOR",
+      "html_url": "https://github.com/re1mon/HOS_ARTWORK_EXTRACTOR",
+      "description": "Portable Windows tool for extracting artwork pages from PDF files with configurable detection modes and presets.",
+      "pushed_at": "2026-12-07T15:01:54Z",
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "release": {
+        "tag_name": "v1.0.1",
+        "name": "HOS_ARTWORK_EXTRACTOR v1.0.1",
+        "published_at": "2026-12-07T15:01:54Z",
+        "html_url": "https://github.com/re1mon/HOS_ARTWORK_EXTRACTOR/releases/tag/v1.0.1"
+      }
+    },
+    {
+      "name": "HOS_Material_Library_Manager",
+      "full_name": "re1mon/HOS_Material_Library_Manager",
+      "html_url": "https://github.com/re1mon/HOS_Material_Library_Manager",
+      "description": "A Houdini digital asset for organizing USD material libraries, generating thumbnails, and optionally synchronizing collections with ODTools.",
+      "pushed_at": "2026-12-08T18:20:37Z",
+      "archived": false,
+      "stargazers_count": 2,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "release": {
+        "tag_name": "v2.3",
+        "name": "HOS Material Library Manager V2.3",
+        "published_at": "2026-12-08T18:05:13Z",
+        "html_url": "https://github.com/re1mon/HOS_Material_Library_Manager/releases/tag/v2.3"
+      }
+    },
+    {
+      "name": "HOS_Perfect_Dark",
+      "full_name": "re1mon/HOS_Perfect_Dark",
+      "html_url": "https://github.com/re1mon/HOS_Perfect_Dark",
+      "description": "Houdini workspace customization and productivity utilities from Houdini Oversimplified (HOS).",
+      "pushed_at": "2026-12-13T16:26:12Z",
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "release": {
+        "tag_name": "v2.2.0",
+        "name": "HOS Perfect Dark v2.2.0",
+        "published_at": "2026-12-10T11:55:29Z",
+        "html_url": "https://github.com/re1mon/HOS_Perfect_Dark/releases/tag/v2.2.0"
+      }
+    },
+    {
+      "name": "HOS_ATLAS",
+      "full_name": "re1mon/HOS_ATLAS",
+      "html_url": "https://github.com/re1mon/HOS_ATLAS",
+      "description": "HOS ATLAS \u2014 Visual Reference Intelligence for Eagle",
+      "pushed_at": "2026-12-13T16:29:46Z",
+      "archived": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "release": {
+        "tag_name": "v1.0.0",
+        "name": "HOS ATLAS v1.0.0",
+        "published_at": "2026-12-13T13:50:22Z",
+        "html_url": "https://github.com/re1mon/HOS_ATLAS/releases/tag/v1.0.0"
+      }
+    }
+  ]
+}
