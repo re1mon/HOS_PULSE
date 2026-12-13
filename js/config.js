@@ -16,6 +16,6 @@ export function parseConfig(search = window.location.search) {
   const refresh = Math.max(300, Number.parseInt(params.get('refresh') || '900', 10) || 900);
   const accent = /^#[0-9a-f]{6}$/i.test(params.get('accent') || '') ? params.get('accent') : '#58A6FF';
   const hide = new Set((params.get('hide') || '').split(',').map(v => v.trim()).filter(Boolean));
-  return { owner: cleanText(params.get('owner'), 're1mon', 39).replace(/[^\w-]/g, ''), repos, view, theme, accent, title: cleanText(params.get('title'), 'HOS PULSE', 80), commits, refresh, hide };
+  return { owner: cleanText(params.get('owner'), 're1mon', 39).replace(/[^\w-]/g, ''), repos, view, theme, accent, title: cleanText(params.get('title'), view === 'compact' ? 'GIT UPDATES' : 'HOS PULSE', 80), commits, refresh, hide };
 }
 export function configToQuery(config) { const p = new URLSearchParams({ owner:config.owner, repos:config.repos.join(','), view:config.view, theme:config.theme, accent:config.accent, title:config.title, commits:String(config.commits), refresh:String(config.refresh) }); if (config.hide?.size) p.set('hide', [...config.hide].join(',')); return p; }

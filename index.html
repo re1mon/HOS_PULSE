@@ -3,21 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="HOS PULSE live GitHub development widgets">
-  <title>HOS PULSE</title>
+  <meta name="description" content="Compact live GitHub updates for HOS repositories">
+  <title>GIT UPDATES</title>
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/themes.css">
   <link rel="stylesheet" href="css/widgets.css">
+  <link rel="stylesheet" href="css/compact-overrides.css">
 </head>
 <body>
   <main class="pulse-shell">
     <header class="pulse-header">
-      <div><p class="eyebrow">HOS / LIVE DEVELOPMENT</p><h1 id="page-title">HOS GIT UPDATES</h1></div>
+      <div><p class="eyebrow">HOS / LIVE DEVELOPMENT</p><h1 id="page-title">GIT UPDATES</h1></div>
       <div class="header-actions"><span id="connection-state" class="status-pill">CONNECTING</span><button id="refresh-button" class="button button-quiet" type="button">Refresh</button></div>
     </header>
     <div id="app" aria-live="polite"><div class="loading-panel">Connecting to GitHub…</div></div>
     <footer class="pulse-footer"><span id="last-updated">No data loaded</span><a href="generator.html">Configure widget</a></footer>
   </main>
-  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/app.js?v=compact2"></script>
 </body>
 </html>

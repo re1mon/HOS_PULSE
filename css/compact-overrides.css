@@ -1,0 +1,3 @@
+body.is-compact-view .pulse-header .header-actions { display:none !important; }
+body.is-compact-view .compact-version { margin-left:auto; }
+body.is-compact-view .compact-activity { margin-left:0; text-align:right; }
