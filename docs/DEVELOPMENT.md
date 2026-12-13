@@ -13,6 +13,7 @@
 - Added compact, expanded card, and dashboard renderers.
 - Configured the default dashboard to show one card for each of the six initial HOS repositories.
 - Added explicit last-commit and inferred activity text to every repository card.
+- Added compact-list activity colors: green active, blue recently updated, amber inactive, and red archived.
 - Added a widget generator with URL preview and clipboard copy.
 - Added explicit connection states and graceful missing-release/partial-failure handling.
 
@@ -21,6 +22,7 @@
 - Public GitHub REST API only: no token can be exposed in a static frontend.
 - Detailed commit and release requests are made for configured repositories; dashboard discovery is intentionally deferred to the generator/future dashboard optimization.
 - Repository activity labels are inferred from timestamps and archived state; they are not claims about the maintainer's official status.
+- Compact-list colors are functional status cues, not an official HOS branding standard.
 - The initial license is MIT as a provisional default and should be confirmed before publication.
 
 ### Known limitations
