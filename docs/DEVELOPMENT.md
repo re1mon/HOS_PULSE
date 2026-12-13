@@ -6,6 +6,7 @@
 
 - Audited the project directory on 2026-12-13; it was empty and contained no prototype or Git metadata.
 - Confirmed `gh` is not installed on the current Windows environment.
+- Created `re1mon/HOS_PULSE`, pushed `main`, enabled GitHub Pages, and verified the live HTTPS widget.
 - Added a static HTML/CSS/vanilla JavaScript application with no runtime dependencies.
 - Added URL parsing and sanitization for owner, repositories, view, theme, accent, title, commit count, refresh interval, and hidden fields.
 - Added GitHub repository, commit, latest-release, and repository-discovery request boundaries.
@@ -27,7 +28,6 @@
 
 ### Known limitations
 
-- GitHub Pages and the public repository have not been created or verified.
 - Notion iframe behavior has not been tested.
 - No automated browser test runner is installed; the smoke script checks structure and key source markers only.
 - Release download counts and repository exclusion controls are not yet exposed in the UI.

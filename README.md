@@ -33,7 +33,7 @@ With no `repos` parameter, the dashboard requests the six initial HOS repositori
 
 ## Current limitation
 
-The first milestone uses unauthenticated GitHub REST requests. GitHub rate limits are detected and cached data is shown when available. A deployment has not yet been created or verified; the local workspace is the source of truth until the repository and Pages site are explicitly checked.
+The first milestone uses unauthenticated GitHub REST requests. GitHub rate limits are detected and cached data is shown when available. The project is published at `https://re1mon.github.io/HOS_PULSE/` through GitHub Pages.
 
 ## Development
 
