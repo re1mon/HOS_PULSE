@@ -17,6 +17,8 @@ jobs:
       - name: Check out main
         uses: actions/checkout@v4
       - name: Generate public snapshot
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/update-data.py
       - name: Generate Notion status card
         run: python scripts/render-status-card.py

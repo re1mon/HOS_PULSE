@@ -7,14 +7,7 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 OWNER = os.environ.get("HOS_PULSE_OWNER", "re1mon")
-REPOS = [
-    "HOS_HARVEST_STANDALONE",
-    "HOS_HOUDINI_PRIVACY_CLEANER",
-    "HOS_ARTWORK_EXTRACTOR",
-    "HOS_Material_Library_Manager",
-    "HOS_Perfect_Dark",
-    "HOS_ATLAS",
-]
+REPO_PREFIX = os.environ.get("HOS_PULSE_REPO_PREFIX", "HOS_")
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -26,13 +19,27 @@ def get_json(path):
             "User-Agent": "HOS-PULSE-data-refresh",
         },
     )
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        request.add_header("Authorization", f"Bearer {token}")
     with urlopen(request, timeout=20) as response:
         return json.load(response)
 
 
+def discover_repo_names():
+    repos = get_json(f"/users/{OWNER}/repos?per_page=100&type=public&sort=updated")
+    return sorted(
+        repo["name"]
+        for repo in repos
+        if repo.get("name", "").startswith(REPO_PREFIX)
+    )
+
+
 def main():
     repositories = []
-    for name in REPOS:
+    repo_names = discover_repo_names()
+    print(f"Discovered {len(repo_names)} public {REPO_PREFIX!r} repositories")
+    for name in repo_names:
         try:
             repo = get_json(f"/repos/{OWNER}/{name}")
             release = None

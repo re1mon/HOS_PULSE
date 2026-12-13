@@ -11,4 +11,6 @@ $checks = @(
 foreach ($check in $checks) { if (-not (Select-String -Path $check.Path -Pattern $check.Text -SimpleMatch)) { throw "Missing marker '$($check.Text)' in $($check.Path)" } }
 if (-not (Test-Path 'scripts/render-status-card.py')) { throw 'Missing status-card generator' }
 if (-not (Select-String -Path '.github/workflows/update-data.yml' -Pattern 'render-status-card.py' -SimpleMatch)) { throw 'Workflow does not generate status.svg' }
+if (-not (Select-String -Path 'scripts/update-data.py' -Pattern 'discover_repo_names' -SimpleMatch)) { throw 'Snapshot generator does not discover repositories' }
+if (-not (Select-String -Path 'js/app.js' -Pattern 'discoverRepositories' -SimpleMatch)) { throw 'Dashboard does not discover repositories' }
 Write-Output "HOS PULSE smoke checks passed: $($required.Count) required files and $($checks.Count) source markers."
