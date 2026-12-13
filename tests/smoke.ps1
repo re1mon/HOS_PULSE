@@ -1,0 +1,12 @@
+$ErrorActionPreference = 'Stop'
+$required = @('index.html','generator.html','README.md','js/config.js','js/cache.js','js/github-api.js','js/widgets.js','js/app.js','js/generator.js','css/base.css','css/themes.css','css/widgets.css','css/generator.css','docs/DEVELOPMENT.md')
+foreach ($file in $required) { if (-not (Test-Path $file)) { throw "Missing required file: $file" } }
+$checks = @(
+  @{ Path='js/config.js'; Text='URLSearchParams' },
+  @{ Path='js/github-api.js'; Text='releases/latest' },
+  @{ Path='js/cache.js'; Text='localStorage' },
+  @{ Path='js/widgets.js'; Text='renderDashboard' },
+  @{ Path='generator.html'; Text='copy-button' }
+)
+foreach ($check in $checks) { if (-not (Select-String -Path $check.Path -Pattern $check.Text -SimpleMatch)) { throw "Missing marker '$($check.Text)' in $($check.Path)" } }
+Write-Output "HOS PULSE smoke checks passed: $($required.Count) required files and $($checks.Count) source markers."

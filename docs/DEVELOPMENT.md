@@ -1,0 +1,37 @@
+# Development record
+
+## Milestone 01 — Foundation
+
+### Completed
+
+- Audited the project directory on 2026-12-13; it was empty and contained no prototype or Git metadata.
+- Confirmed `gh` is not installed on the current Windows environment.
+- Added a static HTML/CSS/vanilla JavaScript application with no runtime dependencies.
+- Added URL parsing and sanitization for owner, repositories, view, theme, accent, title, commit count, refresh interval, and hidden fields.
+- Added GitHub repository, commit, latest-release, and repository-discovery request boundaries.
+- Added a 15-minute cache with stale fallback support and in-memory fallback for iframe/private-storage restrictions.
+- Added compact, expanded card, and dashboard renderers.
+- Added a widget generator with URL preview and clipboard copy.
+- Added explicit connection states and graceful missing-release/partial-failure handling.
+
+### Technical decisions
+
+- Public GitHub REST API only: no token can be exposed in a static frontend.
+- Detailed commit and release requests are made for configured repositories; dashboard discovery is intentionally deferred to the generator/future dashboard optimization.
+- Repository activity labels are inferred from timestamps and archived state; they are not claims about the maintainer's official status.
+- The initial license is MIT as a provisional default and should be confirmed before publication.
+
+### Known limitations
+
+- GitHub Pages and the public repository have not been created or verified.
+- Notion iframe behavior has not been tested.
+- No automated browser test runner is installed; the smoke script checks structure and key source markers only.
+- Release download counts and repository exclusion controls are not yet exposed in the UI.
+- Generator repository discovery is not yet wired to an owner search endpoint.
+
+### Next validation
+
+1. Run `tests/smoke.ps1`.
+2. Serve the folder over HTTP and manually verify all three views with live public repositories.
+3. Review the visual result at compact iframe widths.
+4. Confirm the GitHub repository state and deployment method before any push.

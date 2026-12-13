@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Generate a HOS PULSE widget URL">
+  <title>Configure HOS PULSE</title>
+  <link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/themes.css"><link rel="stylesheet" href="css/generator.css">
+</head>
+<body>
+  <main class="generator-shell">
+    <header class="pulse-header"><div><p class="eyebrow">HOS / WIDGET GENERATOR</p><h1>Configure HOS PULSE</h1><p class="lede">Choose the data and presentation. The preview uses the same widget renderer as the embed.</p></div><a class="button button-quiet" href="index.html">Open widget</a></header>
+    <section class="generator-layout">
+      <form id="generator-form" class="panel config-form">
+        <label>GitHub username<input name="owner" value="re1mon" autocomplete="off" required></label>
+        <label>Repositories <span class="hint">comma-separated</span><input name="repos" value="HOS_HARVEST_STANDALONE" autocomplete="off" required></label>
+        <div class="field-row"><label>Layout<select name="view"><option value="compact">Compact banner</option><option value="card" selected>Expanded card</option><option value="dashboard">Portfolio dashboard</option></select></label><label>Theme<select name="theme"><option value="dark" selected>Dark</option><option value="light">Light</option><option value="auto">Auto</option></select></label></div>
+        <div class="field-row"><label>Accent<input name="accent" type="color" value="#58a6ff"></label><label>Visible commits<input name="commits" type="number" min="0" max="10" value="3"></label></div>
+        <label>Custom title<input name="title" value="HOS PULSE" autocomplete="off"></label>
+        <fieldset><legend>Hide optional elements</legend><label class="check"><input type="checkbox" name="hide" value="description"> Description</label><label class="check"><input type="checkbox" name="hide" value="stats"> Statistics</label><label class="check"><input type="checkbox" name="hide" value="commits"> Recent commits</label><label class="check"><input type="checkbox" name="hide" value="release"> Release notes</label></fieldset>
+        <div class="form-actions"><button class="button button-primary" type="submit">Update preview</button><button class="button button-quiet" id="reset-button" type="button">Reset</button></div>
+      </form>
+      <section class="preview-column"><div class="preview-toolbar"><span>LIVE PREVIEW</span><button id="copy-button" class="button button-quiet" type="button">Copy embed URL</button></div><div id="preview" class="panel preview-panel"></div><label class="generated-url">Generated URL<textarea id="generated-url" readonly rows="3"></textarea></label><p id="copy-state" class="hint"></p></section>
+    </section>
+  </main>
+  <script type="module" src="js/generator.js"></script>
+</body>
+</html>
