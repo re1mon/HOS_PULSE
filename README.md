@@ -17,6 +17,8 @@ No GitHub token, server, build step, Python installation, Houdini installation, 
 
 With no `repos` parameter, the dashboard requests the six initial HOS repositories and renders one card per repository. Each card shows inferred activity state, last commit time, latest release, and direct GitHub links.
 
+For Notion's file-upload embed, use `notion-widget.html`. It is a standalone compact widget with inline CSS and JavaScript; upload it through a Notion `/embed` block when an external GitHub Pages iframe is shown only as “view in browser”.
+
 ## Supported parameters
 
 | Parameter | Values | Default |

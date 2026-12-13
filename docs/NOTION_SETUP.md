@@ -34,3 +34,15 @@ https://re1mon.github.io/HOS_PULSE/?owner=re1mon&repos=HOS_HARVEST_STANDALONE,HO
 - Repository and release links.
 
 The widget does not claim that a project is officially abandoned. It reports observable GitHub activity only. Unauthenticated GitHub API limits can temporarily cause cached data or unavailable cards.
+
+## If Notion only shows “view in browser”
+
+Use the standalone file in the project root: `notion-widget.html`.
+
+1. Download `notion-widget.html` from the GitHub repository.
+2. In Notion, create a new `/embed` block.
+3. Choose `Upload` instead of `Embed link`.
+4. Select `notion-widget.html`.
+5. Resize the uploaded widget block.
+
+This file has no local CSS or JavaScript dependencies. It still reads public GitHub data directly, so it can update when opened. HTML execution inside uploaded Notion files is feature/version-dependent; if the upload displays the source as a file instead of rendering it, use the public URL in a browser or request a Notion workspace feature that supports HTML embeds.
