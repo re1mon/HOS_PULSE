@@ -1,3 +1,8 @@
 body.is-compact-view .pulse-header .header-actions { display:none !important; }
 body.is-compact-view .compact-version { margin-left:auto; }
 body.is-compact-view .compact-activity { margin-left:0; text-align:right; }
+body.is-compact-view .compact-project { flex:none; max-width:32%; }
+body.is-compact-view .compact-description { flex:1; min-width:0; overflow:hidden; color:var(--text-secondary); font-size:.75rem; text-overflow:ellipsis; white-space:nowrap; }
+body.is-compact-view .widget-stack { gap:0; }
+body.is-compact-view .widget-card.compact { min-height:30px; padding-top:4px; padding-bottom:4px; border-radius:8px; }
+body.is-compact-view .compact-row { line-height:1.1; }
