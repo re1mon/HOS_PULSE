@@ -17,7 +17,7 @@
       <circle cx="22" cy="24" r="5" fill="#3fb950"/>
       <text x="40" y="29" fill="#e6edf3" class="name">HOS_ATLAS</text>
       <text x="485" y="29" fill="#58a6ff" class="version">v1.0.0</text>
-      <text x="570" y="29" fill="#3fb950" class="activity">Active · 35h ago</text>
+      <text x="570" y="29" fill="#3fb950" class="activity">Active · 2d ago</text>
     </g>
     <g transform="translate(20 168)">
       <rect width="720" height="48" rx="9" fill="#161b22" stroke="#30363d"/>
@@ -37,11 +37,11 @@
     </g>
     <g transform="translate(20 280)">
       <rect width="720" height="48" rx="9" fill="#161b22" stroke="#30363d"/>
-      <rect width="4" height="48" rx="2" fill="#3fb950"/>
-      <circle cx="22" cy="24" r="5" fill="#3fb950"/>
+      <rect width="4" height="48" rx="2" fill="#58a6ff"/>
+      <circle cx="22" cy="24" r="5" fill="#58a6ff"/>
       <text x="40" y="29" fill="#e6edf3" class="name">HOS_Material_Library_Manager</text>
       <text x="485" y="29" fill="#58a6ff" class="version">v2.3</text>
-      <text x="570" y="29" fill="#3fb950" class="activity">Active · 6d ago</text>
+      <text x="570" y="29" fill="#58a6ff" class="activity">Recently updated · 7d ago</text>
     </g>
     <g transform="translate(20 336)">
       <rect width="720" height="48" rx="9" fill="#161b22" stroke="#30363d"/>
@@ -57,6 +57,6 @@
       <circle cx="22" cy="24" r="5" fill="#3fb950"/>
       <text x="40" y="29" fill="#e6edf3" class="name">HOS_Perfect_Dark</text>
       <text x="485" y="29" fill="#58a6ff" class="version">v2.2.0</text>
-      <text x="570" y="29" fill="#3fb950" class="activity">Active · 35h ago</text>
+      <text x="570" y="29" fill="#3fb950" class="activity">Active · 2d ago</text>
     </g>
 </svg>
