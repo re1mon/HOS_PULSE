@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:16:24.494379+00:00",
+  "generated_at": "2026-12-20T17:51:37.509795+00:00",
   "owner": "re1mon",
   "repositories": [
     {
@@ -92,7 +92,7 @@
       "full_name": "re1mon/HOS_PULSE",
       "html_url": "https://github.com/re1mon/HOS_PULSE",
       "description": "Live GitHub development widgets for Notion and static websites.",
-      "pushed_at": "2026-12-20T07:12:57Z",
+      "pushed_at": "2026-12-20T13:16:25Z",
       "archived": false,
       "stargazers_count": 0,
       "forks_count": 0,
@@ -104,16 +104,16 @@
       "full_name": "re1mon/HOS_Perfect_Dark",
       "html_url": "https://github.com/re1mon/HOS_Perfect_Dark",
       "description": "Houdini workspace customization and productivity utilities from Houdini Oversimplified (HOS).",
-      "pushed_at": "2026-12-16T09:56:47Z",
+      "pushed_at": "2026-12-20T14:53:43Z",
       "archived": false,
       "stargazers_count": 0,
       "forks_count": 0,
       "open_issues_count": 0,
       "release": {
-        "tag_name": "v2.2.0",
-        "name": "HOS Perfect Dark v2.2.0",
-        "published_at": "2026-12-10T11:55:29Z",
-        "html_url": "https://github.com/re1mon/HOS_Perfect_Dark/releases/tag/v2.2.0"
+        "tag_name": "v2.3.0",
+        "name": "HOS Perfect Dark v2.3.0",
+        "published_at": "2026-12-20T14:24:23Z",
+        "html_url": "https://github.com/re1mon/HOS_Perfect_Dark/releases/tag/v2.3.0"
       }
     }
   ]
